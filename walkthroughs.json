@@ -1,0 +1,104 @@
+{
+  "guide": "CNCR Bluetooth App Guide",
+  "link": "index.html#walk={id}&sensor={sensor}",
+  "sensors": [
+    "HART",
+    "MODBUS",
+    "ANALOG"
+  ],
+  "walkthroughs": [
+    {
+      "id": "setup",
+      "title": "Guided setup",
+      "kind": "setup",
+      "sensors": [
+        "HART",
+        "MODBUS",
+        "ANALOG"
+      ]
+    },
+    {
+      "id": "COMMUNICATION_ERROR",
+      "title": "Communication Error",
+      "kind": "troubleshooting",
+      "sensors": [
+        "HART",
+        "MODBUS",
+        "ANALOG"
+      ]
+    },
+    {
+      "id": "VIEW_ECHO_CURVE",
+      "title": "How to View Echo Curve",
+      "kind": "troubleshooting",
+      "sensors": [
+        "HART",
+        "MODBUS",
+        "ANALOG"
+      ]
+    },
+    {
+      "id": "FASTER_READINGS",
+      "title": "How to Get Faster Readings",
+      "kind": "troubleshooting",
+      "sensors": [
+        "HART",
+        "MODBUS",
+        "ANALOG"
+      ]
+    },
+    {
+      "id": "INACCURATE_READING",
+      "title": "Inaccurate readings",
+      "kind": "troubleshooting",
+      "sensors": [
+        "HART",
+        "MODBUS",
+        "ANALOG"
+      ]
+    },
+    {
+      "id": "HART_ADDRESS",
+      "title": "How to Change the HART Address",
+      "kind": "troubleshooting",
+      "sensors": [
+        "HART"
+      ]
+    },
+    {
+      "id": "HART_TO_ANALOG",
+      "title": "How to Set the Sensor from HART to 4-20 mA",
+      "kind": "troubleshooting",
+      "sensors": [
+        "HART",
+        "ANALOG"
+      ]
+    },
+    {
+      "id": "FALSE_SIGNAL",
+      "title": "How to Map a False Signal",
+      "kind": "troubleshooting",
+      "sensors": [
+        "HART",
+        "MODBUS",
+        "ANALOG"
+      ]
+    },
+    {
+      "id": "MODBUS_ADDRESS",
+      "title": "How to Change the Modbus Address",
+      "kind": "troubleshooting",
+      "sensors": [
+        "MODBUS"
+      ]
+    },
+    {
+      "id": "INACCURATE_READINGS",
+      "title": "Inaccurate readings",
+      "kind": "troubleshooting",
+      "sensors": [
+        "ANALOG"
+      ]
+    }
+  ]
+}
